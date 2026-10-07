@@ -1,0 +1,22 @@
+Reflectievragen PHP Week 5: 
+
+Waarom is kmToMiles() beter dan de formule steeds opnieuw uitschrijven?
+
+De functie kmToMiles() is beter dan de formule steeds opnieuw uitschrijven, omdat je de berekening maar één keer goed moet programmeren en die daarna gemakkelijk meerdere keren kunt hergebruiken.
+
+Wat is het verschil tussen een parameter en een formulierwaarde?
+
+Een parameter is een waarde die je aan een functie meegeeft, zoals kmToMiles(10), terwijl een formulierwaarde afkomstig is uit een invulveld in het HTML-formulier, zoals $_POST['value'].
+
+Waarom geef je de wisselkoers liever als parameter mee dan hem overal hardcoded te herhalen?
+
+Je geeft de wisselkoers liever als parameter mee, omdat je dan dezelfde functie voor verschillende koersen kunt gebruiken zonder de code steeds opnieuw te herhalen.
+
+Welke calculatorbewerkingen hebben één invoerwaarde nodig en welke twee?
+
+Bewerkingen zoals optellen, aftrekken, vermenigvuldigen, delen en machtsverheffen hebben meestal twee invoerwaarden nodig, terwijl worteltrekken en omzettingen zoals km → miles maar één waarde nodig hebben.
+
+
+Hoe zou dat verschil later invloed kunnen hebben op het HTML-formulier?
+
+Dat verschil betekent dat het HTML-formulier later per bewerking kan verschillen: bij één invoerwaarde is één invoerveld genoeg, bij twee invoerwaarden heb je twee invoervelden nodig.

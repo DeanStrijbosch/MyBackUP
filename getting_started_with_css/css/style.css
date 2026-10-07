@@ -1,0 +1,19 @@
+h1 {
+    font-size: 30px;
+    color: #F24C05;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    font-size: 16px;
+    color: #BF3C04;
+    font-family: Arial, sans-serif;
+}
+
+.paragraph-two {
+    color: #fffb04d5;
+}
+
+.paragraph-three {
+    color: #00ffea;
+}

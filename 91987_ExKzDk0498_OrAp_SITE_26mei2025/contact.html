@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="Dean Strijbosch">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Contact - Pixel Paradise</title>
+    <style>
+        form {
+            max-width: 600px;
+            margin: 2em auto;
+            background-color: #fff;
+            padding: 2em;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        label {
+            display: block;
+            margin-top: 1em;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.5em;
+            margin-top: 0.3em;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .form-buttons {
+            margin-top: 1.5em;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        button {
+            padding: 0.6em 1.2em;
+            font-weight: bold;
+            background-color: #69b3e7;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #4a91c4;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigatiebalk -->
+<nav style="display: flex; justify-content: space-between; align-items: center;">
+    <!-- Linkerzijde met menu -->
+    <ul style="display: flex; list-style: none; gap: 20px;">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="producten.html">Producten</a></li>
+        <li><a href="geschiedenis.html">Geschiedenis</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="bedrijfsgegevens.html">Bedrijfsgegevens</a></li>
+    </ul>
+    
+    <!-- Rechterzijde met logo -->
+    <img src="Image/logo Pixel Paradise.png" alt="Pixel Paradise Logo" style="height: 50px;">
+</nav>
+
+<!-- Contactformulier -->
+    <form action="verzonden.html" method="post">
+        <h2>Contactformulier</h2>
+
+        <label for="voornaam">Voornaam:</label>
+        <input type="text" id="voornaam" name="voornaam" required>
+
+        <label for="tussenvoegsel">Tussenvoegsel:</label>
+        <input type="text" id="tussenvoegsel" name="tussenvoegsel">
+
+        <label for="achternaam">Achternaam:</label>
+        <input type="text" id="achternaam" name="achternaam" required>
+
+        <label for="telefoon">Telefoonnummer:</label>
+        <input type="tel" id="telefoon" name="telefoon">
+
+        <label for="email">E-mailadres:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="opmerking">Vraag of opmerking:</label>
+        <textarea id="opmerking" name="opmerking" required></textarea>
+
+        <div class="form-buttons">
+            <button type="submit">Verzenden</button>
+            <button type="reset">Herstellen</button>
+        </div>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+1. Wat is het verschil tussen `isset($_POST['submit'])` en `$_SERVER['REQUEST_METHOD'] === 'POST'`?
+isset($_POST['submit']) controleert of de submitknop is meegestuurd. $_SERVER['REQUEST_METHOD'] === 'POST' controleert of het formulier met POST is verstuurd.
+2. Waarom zijn die controles geen validatie van alle formulierwaarden?
+Ze controleren alleen of het formulier is verstuurd, niet of de ingevulde gegevens geldig zijn.
+3. Wat is in `makeFullName($firstName, $lastName)` een parameter en wat geeft `return` terug?
+$firstName en $lastName zijn parameters. return geeft de samengestelde volledige naam terug.
+4. Waarom laat je een functie liever waarden als parameters ontvangen dan `$_POST` rechtstreeks uitlezen?
+Zo blijft de functie duidelijk en herbruikbaar en is hij niet afhankelijk van het formulier.
+5. Welke test liet een fout zien die je anders misschien niet had opgemerkt? maak de antwoorden simple, kort en bondig 
+Delen door nul liet een fout zien die je anders misschien niet had opgemerkt.

@@ -1,0 +1,25 @@
+
+
+1. Wat is het verschil tussen een waarde die je zelf in $number = 10; zet en een waarde uit $_POST?
+2. Waarom wordt een calculator interessanter zodra de getallen uit een formulier komen?
+3. Welke rol speelt if bij het kiezen van een berekening?
+4. Wat moet je controleren voordat je gaat delen?
+
+
+
+
+
+
+
+
+
+
+
+
+1. `$number = 10;` is een vaste waarde die je zelf in de code zet. Een waarde uit `$_POST` komt van de gebruiker via een formulier.
+
+2. De calculator wordt interessanter omdat de gebruiker zelf getallen kan invoeren.
+
+3. `if` controleert welke berekening de gebruiker heeft gekozen.
+
+4. Je moet controleren of het tweede getal niet `0` is. Delen door nul kan niet.

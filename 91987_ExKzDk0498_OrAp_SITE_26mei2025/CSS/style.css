@@ -1,0 +1,49 @@
+/* Pixel-lettertype importeren */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Algemene opmaak */
+body {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.9rem;
+    margin: 0;
+    padding: 0;
+    background-color: #ffd3b6;
+    color: #333;
+}
+
+/* Navigatiebalk */
+nav {
+    background-color: #69b3e7;
+    padding: 1em;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1em;
+}
+
+nav ul li a {
+    color: #a8e6cf;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Secties */
+section {
+    padding: 2em;
+    background-color: #ffffff;
+    margin: 1em;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #69b3e7;
+}

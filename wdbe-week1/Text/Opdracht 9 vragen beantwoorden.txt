@@ -1,0 +1,9 @@
+Opdracht 9 vragen beantwoorden
+
+Welke PHP-code kan de browser nog zien?
+
+De browser kan de PHP-code zelf niet zien. In de broncode zie ik alleen de HTML die door PHP is gegenereerd, zoals <h1>Frontend or Backend?</h1> en de <p>-elementen.
+
+Waarom?
+
+PHP wordt eerst op de server uitgevoerd. Daarna stuurt de server alleen de gegenereerde HTML naar de browser. Daarom kan de browser de originele <?php ... ?> code niet zien.

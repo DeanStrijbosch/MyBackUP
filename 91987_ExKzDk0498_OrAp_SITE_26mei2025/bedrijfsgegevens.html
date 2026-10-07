@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="Dean Strijbosch">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Bedrijfsgegevens - Pixel Paradise</title>
+   <style>
+        .iframe-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3em;
+}
+section {
+            max-width: 600px;
+            margin: 2em auto;
+            padding: 2em;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #69b3e7;
+        }
+
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 0.8em;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigatiebalk -->
+<nav style="display: flex; justify-content: space-between; align-items: center;">
+    <!-- Linkerzijde met menu -->
+    <ul style="display: flex; list-style: none; gap: 20px;">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="producten.html">Producten</a></li>
+        <li><a href="geschiedenis.html">Geschiedenis</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="bedrijfsgegevens.html">Bedrijfsgegevens</a></li>
+    </ul>
+    
+    <!-- Rechterzijde met logo -->
+    <img src="Image/logo Pixel Paradise.png" alt="Pixel Paradise Logo" style="height: 50px;">
+</nav>
+
+<!-- Bedrijfsgegevens -->
+    <section>
+        <h2>Bedrijfsgegevens</h2>
+        <ul>
+            <li><strong>Naam:</strong> Dean Strijbosch</li>
+            <li><strong>Adres:</strong> Markt 1</li>
+            <li><strong>Postcode & Plaats:</strong> 5701 RH Helmond</li>
+            <li><strong>E-mailadres:</strong> info@pixelparadise.nl</li>
+            <li><strong>Telefoonnummer:</strong> 06-12345678</li>
+        </ul>
+    </section>
+    
+    <!-- Iframe Google Maps -->
+    <div class="iframe-container">
+        <iframe 
+            src="https://www.google.com/maps?q=Markt+1,+Helmond&output=embed" 
+            width="500" 
+            height="400" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+
+</body>
+</html>

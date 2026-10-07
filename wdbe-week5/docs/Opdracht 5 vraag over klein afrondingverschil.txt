@@ -1,0 +1,3 @@
+Waarom kan er een klein afrondingsverschil ontstaan?
+
+Er kan een klein afrondingsverschil ontstaan omdat we bij de omrekening met decimalen werken en daarna het resultaat afronden op twee decimalen. Daardoor is het terugrekenen niet altijd precies gelijk aan het originele getal, maar wel bijna gelijk. Bijvoorbeeld: 10 kilometer wordt 6,21 mijl, en terug omrekenen geeft ongeveer 9,99 kilometer. Dat verschil is klein en komt door het afronden.
