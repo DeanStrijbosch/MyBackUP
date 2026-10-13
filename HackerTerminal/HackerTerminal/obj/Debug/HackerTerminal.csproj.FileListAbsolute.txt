@@ -1,0 +1,7 @@
+C:\Users\dstri\source\repos\HackerTerminal\HackerTerminal\obj\Debug\HackerTerminal.csproj.AssemblyReference.cache
+C:\Users\dstri\source\repos\HackerTerminal\HackerTerminal\obj\Debug\HackerTerminal.csproj.CoreCompileInputs.cache
+C:\Users\dstri\source\repos\HackerTerminal\HackerTerminal\bin\Debug\HackerTerminal.exe.config
+C:\Users\dstri\source\repos\HackerTerminal\HackerTerminal\bin\Debug\HackerTerminal.exe
+C:\Users\dstri\source\repos\HackerTerminal\HackerTerminal\bin\Debug\HackerTerminal.pdb
+C:\Users\dstri\source\repos\HackerTerminal\HackerTerminal\obj\Debug\HackerTerminal.exe
+C:\Users\dstri\source\repos\HackerTerminal\HackerTerminal\obj\Debug\HackerTerminal.pdb

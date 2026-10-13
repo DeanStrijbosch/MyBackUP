@@ -1,0 +1,10 @@
+C:\Users\dstri\source\repos\Hackerconsole_DSTR\Hackerconsole_DSTR\bin\Debug\Hackerconsole_DSTR.exe.config
+C:\Users\dstri\source\repos\Hackerconsole_DSTR\Hackerconsole_DSTR\bin\Debug\Hackerconsole_DSTR.exe
+C:\Users\dstri\source\repos\Hackerconsole_DSTR\Hackerconsole_DSTR\bin\Debug\Hackerconsole_DSTR.pdb
+C:\Users\dstri\source\repos\Hackerconsole_DSTR\Hackerconsole_DSTR\obj\Debug\Hackerconsole_DSTR.csproj.AssemblyReference.cache
+C:\Users\dstri\source\repos\Hackerconsole_DSTR\Hackerconsole_DSTR\obj\Debug\Hackerconsole_DSTR.Properties.Resources.resources
+C:\Users\dstri\source\repos\Hackerconsole_DSTR\Hackerconsole_DSTR\obj\Debug\Hackerconsole_DSTR.csproj.GenerateResource.cache
+C:\Users\dstri\source\repos\Hackerconsole_DSTR\Hackerconsole_DSTR\obj\Debug\Hackerconsole_DSTR.csproj.CoreCompileInputs.cache
+C:\Users\dstri\source\repos\Hackerconsole_DSTR\Hackerconsole_DSTR\obj\Debug\Hackerconsole_DSTR.exe
+C:\Users\dstri\source\repos\Hackerconsole_DSTR\Hackerconsole_DSTR\obj\Debug\Hackerconsole_DSTR.pdb
+C:\Users\dstri\source\repos\Hackerconsole_DSTR\Hackerconsole_DSTR\obj\Debug\Hackerconsole_DSTR.frmHackerTool.resources
