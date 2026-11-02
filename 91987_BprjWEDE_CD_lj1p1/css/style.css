@@ -1,0 +1,694 @@
+/* Reset browser defaults so spacing is consistent on all pages. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Set the site font, outside background and default text color. */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+    min-height: 100vh;
+    padding: 32px 18px;
+    color: #1f2937;
+}
+
+/* Keep the main page heading consistent across every page. */
+.page-title {
+    margin-bottom: 16px;
+    color: #1e3a8a;
+    font-size: 30px;
+}
+
+/* Center the shared site container and arrange header, content and footer. */
+.site-shell {
+    width: 100%;
+    max-width: 1050px;
+    min-height: calc(100vh - 64px);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #f8fafc;
+    border-radius: 14px;
+    box-shadow: 0 16px 45px rgba(15, 23, 42, 0.25);
+}
+
+/* Style the shared top banner and navigation links. */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px 30px;
+    color: white;
+    background: linear-gradient(90deg, #2563eb 0%, #3b82f6 100%);
+}
+
+.site-brand {
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.site-nav a {
+    padding: 8px 11px;
+    border-radius: 6px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* Give page content a flexible area with consistent spacing. */
+.site-content {
+    width: 100%;
+    flex: 1;
+    padding: 32px;
+}
+
+/* Use the requested contact gradient and page-specific image backgrounds. */
+.site-content.contact-page {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+}
+
+/* Give the calculator and projects pages their own content backgrounds. */
+.site-content.calculator-page {
+    background-image: url('../images/Collage Maths.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.site-content.projects-page {
+    background-image: url('../images/Script Background Project.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Arrange the home page's biography and favourite songs. */
+.site-main {
+    display: grid;
+    gap: 22px;
+}
+
+/* Shared white cards, headings and introductory text. */
+.panel {
+    padding: 28px;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 5px 16px rgba(30, 64, 175, 0.07);
+}
+
+.panel h2 {
+    margin-bottom: 12px;
+    color: #1e3a8a;
+    font-size: 27px;
+}
+
+.panel p {
+    line-height: 1.7;
+}
+
+.eyebrow {
+    margin-bottom: 8px;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+/* Style the profile image and home-page call-to-action. */
+.profile-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 210px;
+    align-items: center;
+    gap: 28px;
+}
+
+.profile-copy h2 {
+    font-size: 25px;
+}
+
+.profile-photo {
+    display: block;
+    width: 210px;
+    height: 245px;
+    object-fit: cover;
+    object-position: center 15%;
+    border: 5px solid #dbeafe;
+    border-radius: 10px;
+}
+
+.button-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 18px;
+    border-radius: 6px;
+    color: white;
+    background: linear-gradient(90deg, #2563eb 0%, #3b82f6 100%);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.button-link:hover,
+.button-link:focus-visible {
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+    transform: translateY(-1px);
+}
+
+.song-list {
+    display: grid;
+    gap: 10px;
+    margin: 18px 0 0;
+    padding: 0;
+    list-style-position: inside;
+}
+
+.song-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 13px 15px;
+    border-radius: 6px;
+    background: #eff6ff;
+}
+
+.song-list li span:last-child {
+    color: #475569;
+    text-align: right;
+}
+
+/* Arrange project cards, image galleries and subject lists. */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.project-card {
+    padding: 20px;
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+    background: #f8fafc;
+}
+
+.project-overview {
+    display: grid;
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.detailed-project h3 {
+    margin-bottom: 6px;
+}
+
+.project-subject {
+    margin-bottom: 8px;
+    color: #1d4ed8;
+    font-weight: 700;
+}
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.project-gallery figure {
+    min-width: 0;
+    margin: 0;
+    padding: 10px;
+    border: 1px solid #dbeafe;
+    border-radius: 6px;
+    background: white;
+}
+
+.project-gallery img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+}
+
+.project-gallery figcaption {
+    margin-top: 8px;
+    color: #475569;
+    font-size: 14px;
+    text-align: center;
+}
+
+.learned-subjects ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.learned-subjects li {
+    padding: 10px 16px;
+    border-radius: 20px;
+    color: #1e40af;
+    background: #eff6ff;
+    font-weight: 600;
+}
+
+.project-card h3 {
+    margin-bottom: 9px;
+    color: #1e40af;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 14px;
+    color: #1d4ed8;
+    font-weight: 700;
+}
+
+/* Keep shared forms and input controls clear and easy to use. */
+.site-form {
+    max-width: 480px;
+    margin-top: 22px;
+}
+
+.site-form input,
+.site-form select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #dbeafe;
+    border-radius: 6px;
+    background: white;
+    font: inherit;
+}
+
+.site-form input:focus,
+.site-form select:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.site-form .calculate-btn {
+    width: 100%;
+    margin-top: 2px;
+    text-transform: none;
+}
+
+.details-list {
+    display: grid;
+    gap: 14px;
+    margin: 24px 0;
+}
+
+.details-list div {
+    padding: 14px 16px;
+    border-radius: 6px;
+    background: #eff6ff;
+}
+
+.details-list dt {
+    margin-bottom: 4px;
+    color: #1d4ed8;
+    font-weight: 700;
+}
+
+.details-list dd {
+    margin: 0;
+}
+
+/* Give the contact form its own warm theme and aligned field grid. */
+.contact-panel {
+    background: linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.94));
+}
+
+.contact-panel > h2:not(:first-of-type) {
+    margin-top: 28px;
+    color: #78350f;
+}
+
+.contact-form {
+    max-width: 760px;
+    padding: 22px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.94);
+}
+
+.contact-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 20px;
+}
+
+.contact-form .form-group {
+    margin-bottom: 0;
+}
+
+.contact-form input,
+.contact-form select {
+    min-height: 46px;
+}
+
+/* Arrange the contact form's birthday, buttons and submitted response. */
+.birthday-fieldset {
+    min-width: 0;
+    grid-column: 1 / -1;
+    padding: 14px;
+    border: 1px solid #fde68a;
+    border-radius: 6px;
+}
+
+.birthday-fieldset legend {
+    padding: 0 6px;
+    color: #78350f;
+    font-weight: 700;
+}
+
+.birthday-inputs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.contact-form-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.contact-form-buttons button {
+    text-transform: none;
+}
+
+.contact-submit-btn {
+    color: #422006;
+    background: linear-gradient(90deg, #2563eb 0%, #3b82f6 100%);
+}
+
+.contact-reset-btn {
+    color: white;
+    background: #f59e0b;
+}
+
+.contact-submit-btn:hover,
+.contact-reset-btn:hover {
+    transform: translateY(-2px);
+}
+
+.contact-errors {
+    max-width: 760px;
+}
+
+.contact-errors p {
+    margin-bottom: 8px;
+}
+
+.contact-errors ul {
+    margin-left: 20px;
+}
+
+.submitted-contact {
+    max-width: 760px;
+    margin-top: 22px;
+    padding: 22px;
+    border-radius: 8px;
+    background: white;
+}
+
+.submitted-contact h3 {
+    margin-bottom: 12px;
+    color: #78350f;
+}
+
+.submitted-contact ul {
+    display: grid;
+    gap: 8px;
+    padding-left: 20px;
+}
+
+.muted-note {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Keep site footer and calculator card visually distinct. */
+.site-footer {
+    padding: 18px 30px;
+    color: #dbeafe;
+    background: #1e3a8a;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* Style calculator inputs, operation choices and action buttons. */
+.calculator {
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 500px;
+    overflow: hidden;
+}
+
+.header {
+    background: linear-gradient(90deg, #2563eb 0%, #3b82f6 100%);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.content {
+    padding: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+    font-size: 14px;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 5px rgba(59, 130, 246, 0.3);
+}
+
+.operations {
+    background: #f9fafb;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.operations-title {
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 14px;
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    cursor: pointer;
+    accent-color: #3b82f6;
+}
+
+.checkbox-item label {
+    margin: 0;
+    font-weight: 400;
+    cursor: pointer;
+    color: #555;
+    font-size: 14px;
+}
+
+.button-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+button {
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.calculate-btn {
+    background: linear-gradient(90deg, #2563eb 0%, #3b82f6 100%);
+    color: white;
+    grid-column: span 1;
+}
+
+.calculate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.4);
+}
+
+.reset-btn {
+    background: linear-gradient(90deg, #fbbf24 0%, #f59e0b 100%);
+    color: #333;
+    grid-column: span 1;
+}
+
+.reset-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(251, 191, 36, 0.4);
+}
+
+/* Show calculation results and validation errors with clear colors. */
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #ecfdf5;
+    border-left: 4px solid #10b981;
+    border-radius: 6px;
+    color: #065f46;
+    font-weight: 500;
+}
+
+.error {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fee2e2;
+    border-left: 4px solid #dc2626;
+    border-radius: 6px;
+    color: #991b1b;
+    font-weight: 500;
+}
+
+@media (max-width: 420px) {
+    /* Fit calculator controls on narrow phone screens. */
+    .content {
+        padding: 22px;
+    }
+
+    .checkbox-group {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 680px) {
+    /* Reduce spacing and stack content for smaller screens. */
+    body {
+        padding: 12px;
+    }
+
+    .site-shell {
+        min-height: calc(100vh - 24px);
+    }
+
+    .site-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .site-content {
+        padding: 18px;
+    }
+
+    .panel {
+        padding: 21px;
+    }
+
+    .profile-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-photo {
+        width: min(100%, 260px);
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .birthday-fieldset {
+        grid-column: auto;
+    }
+
+    .birthday-inputs {
+        grid-template-columns: 1fr;
+    }
+
+    .song-list li {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .song-list li span:last-child {
+        text-align: left;
+    }
+}
