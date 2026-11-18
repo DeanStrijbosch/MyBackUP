@@ -1,0 +1,10 @@
+C:\Users\dstri\source\repos\CamelRace\CamelRace\bin\Debug\CamelRace.exe.config
+C:\Users\dstri\source\repos\CamelRace\CamelRace\bin\Debug\CamelRace.exe
+C:\Users\dstri\source\repos\CamelRace\CamelRace\bin\Debug\CamelRace.pdb
+C:\Users\dstri\source\repos\CamelRace\CamelRace\obj\Debug\CamelRace.csproj.AssemblyReference.cache
+C:\Users\dstri\source\repos\CamelRace\CamelRace\obj\Debug\CamelRace.Form1.resources
+C:\Users\dstri\source\repos\CamelRace\CamelRace\obj\Debug\CamelRace.Properties.Resources.resources
+C:\Users\dstri\source\repos\CamelRace\CamelRace\obj\Debug\CamelRace.csproj.GenerateResource.cache
+C:\Users\dstri\source\repos\CamelRace\CamelRace\obj\Debug\CamelRace.csproj.CoreCompileInputs.cache
+C:\Users\dstri\source\repos\CamelRace\CamelRace\obj\Debug\CamelRace.exe
+C:\Users\dstri\source\repos\CamelRace\CamelRace\obj\Debug\CamelRace.pdb
