@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Judo Showdown</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game">
+    <header>
+      <h1>JUDO <span>SHOWDOWN</span></h1>
+      <button id="restartTop">↻ Restart</button>
+    </header>
+
+    <div class="scoreboard">
+      <div class="fighter-card">
+        <div class="fighter-name">YOU · WHITE</div>
+        <div class="health">
+          <div id="playerHealth"></div>
+        </div>
+      </div>
+
+      <div class="score">
+        <span id="playerScore">0</span> :
+        <span id="enemyScore">0</span>
+        <div>IPPON</div>
+      </div>
+
+      <div class="fighter-card right">
+        <div class="fighter-name">AI · BLUE</div>
+        <div class="health">
+          <div id="enemyHealth"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="arena-wrap">
+      <canvas id="arena" width="960" height="540"></canvas>
+
+      <div id="overlay" class="overlay">
+        <h2>READY, JUDOKA?</h2>
+        <p>
+          Move around the mat, get close to your rival,
+          and time your throws. Score an ippon to win!
+        </p>
+        <button id="startBtn">START MATCH</button>
+      </div>
+    </div>
+
+    <div class="below">
+      <div class="panel">
+        <h3>CONTROLS</h3>
+        <p>W A S D — Move</p>
+        <p>SPACE — Throw</p>
+        <p>SHIFT — Block</p>
+        <p>R — Restart</p>
+      </div>
+
+      <div class="panel">
+        <h3>DOJO CALL</h3>
+        <div id="message">Ready to fight?</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

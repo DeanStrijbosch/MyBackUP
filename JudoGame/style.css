@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 18px;
+  color: #f6f2e9;
+  font-family: system-ui, Arial, sans-serif;
+  background: radial-gradient(circle at top, #244653, #0a151b);
+}
+
+.game {
+  width: min(100%, 1000px);
+  margin: auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  letter-spacing: 2px;
+}
+
+h1 span {
+  color: #f4c95d;
+}
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.fighter-card,
+.panel {
+  background: #10232c;
+  border: 1px solid #ffffff20;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.right {
+  text-align: right;
+}
+
+.health {
+  height: 9px;
+  background: #34454d;
+  border-radius: 99px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+#playerHealth {
+  height: 100%;
+  width: 100%;
+  background: #65d6a2;
+}
+
+#enemyHealth {
+  height: 100%;
+  width: 100%;
+  margin-left: auto;
+  background: #ef6351;
+}
+
+.score {
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-align: center;
+  color: #f4c95d;
+}
+
+.arena-wrap {
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #e6d8b5;
+  border-radius: 13px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  background: #08151bd9;
+}
+
+.hidden {
+  display: none !important;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 9px;
+  padding: 12px 18px;
+  font: 700 1rem system-ui;
+  color: #172329;
+  background: #f4c95d;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+.below {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.panel h3 {
+  color: #f4c95d;
+}
+
+@media (max-width: 650px) {
+  .below {
+    grid-template-columns: 1fr;
+  }
+
+  .scoreboard {
+    gap: 5px;
+  }
+}
