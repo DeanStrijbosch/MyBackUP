@@ -1,0 +1,10 @@
+C:\Users\dstri\source\repos\eindopdracht_de_kluis\eindopdracht_de_kluis\bin\Debug\eindopdracht_de_kluis.exe.config
+C:\Users\dstri\source\repos\eindopdracht_de_kluis\eindopdracht_de_kluis\bin\Debug\eindopdracht_de_kluis.exe
+C:\Users\dstri\source\repos\eindopdracht_de_kluis\eindopdracht_de_kluis\bin\Debug\eindopdracht_de_kluis.pdb
+C:\Users\dstri\source\repos\eindopdracht_de_kluis\eindopdracht_de_kluis\obj\Debug\eindopdracht_de_kluis.csproj.AssemblyReference.cache
+C:\Users\dstri\source\repos\eindopdracht_de_kluis\eindopdracht_de_kluis\obj\Debug\eindopdracht_de_kluis.Form1.resources
+C:\Users\dstri\source\repos\eindopdracht_de_kluis\eindopdracht_de_kluis\obj\Debug\eindopdracht_de_kluis.Properties.Resources.resources
+C:\Users\dstri\source\repos\eindopdracht_de_kluis\eindopdracht_de_kluis\obj\Debug\eindopdracht_de_kluis.csproj.GenerateResource.cache
+C:\Users\dstri\source\repos\eindopdracht_de_kluis\eindopdracht_de_kluis\obj\Debug\eindopdracht_de_kluis.csproj.CoreCompileInputs.cache
+C:\Users\dstri\source\repos\eindopdracht_de_kluis\eindopdracht_de_kluis\obj\Debug\eindopdracht_de_kluis.exe
+C:\Users\dstri\source\repos\eindopdracht_de_kluis\eindopdracht_de_kluis\obj\Debug\eindopdracht_de_kluis.pdb
